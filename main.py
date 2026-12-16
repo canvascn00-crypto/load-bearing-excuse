@@ -12,6 +12,7 @@ LINE = "'Temporary' was 214 deploys ago — billing and auth now parse my error 
 
 
 def main() -> None:
+    # Acceptance revision: 192 chars, inside the 1-200 gate, single line.
     assert 1 <= len(LINE) <= 200
     assert "\n" not in LINE
     output = Path("/output/entry.txt")
